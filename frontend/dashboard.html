@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscript | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div>
+            <h1>Subscript</h1>
+            <p>Subscription Management</p>
+        </div>
+
+        <button id="logoutBtn" class="logout-btn">Log Out</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h2>Welcome, <span id="customerName">Customer</span>!</h2>
+            <p>Manage your subscriptions from your dashboard.</p>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Your Subscription</h2>
+
+            <div id="subscriptionInfo" class="info-card">
+                <p>Loading subscription information...</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>Available Plans</h2>
+            <p class="section-description">
+                Choose a plan that works for you.
+            </p>
+
+            <div id="plansContainer" class="plans-container">
+                <p>Loading subscription plans...</p>
+            </div>
+        </section>
+
+        <p id="dashboardMessage"></p>
+
+    </main>
+
+    <footer class="dashboard-footer">
+        © 2026 Subscript. All rights reserved.
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
